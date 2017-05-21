@@ -1,4 +1,5 @@
 # The angular-101 samples wiki!
-Following is the samples application documentation, find each sample in contents below
 
-## Contents
+Samples in this application are inline with the latest Angular release and up to date. They provide a simple showcase of various Angular mechanisms, using simple or complex scenarios, depending on the sample.
+
+To find documentation for each sample, check on the sidebar and navigate to individual items.
